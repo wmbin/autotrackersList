@@ -3,6 +3,7 @@ http://1337.abcvg.info:80/announce
 http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
 http://nyaa.tracker.wf:7777/announce
+http://open.tracker.cl:1337/announce
 http://static.nyap2p.com:8080/announce
 http://tk.greedland.net/announce
 http://torrentsmd.com:8080/announce
@@ -13,7 +14,6 @@ http://tracker.gbitt.info/announce
 http://tracker.internetwarriors.net:1337/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.renfei.net:8080/announce
-http://tracker2.dler.org:80/announce
 http://tracker3.ctix.cn:8080/announce
 http://trackme.theom.nz:80/announce
 http://www.all4nothin.net:80/announce.php
@@ -27,6 +27,7 @@ https://tp.m-team.cc:443/announce.php
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.burnabyhighstar.com/announce
 https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
@@ -52,6 +53,7 @@ udp://announce.augrains.com:6969/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://discover.curiousfacts.blog:6969/announce
 udp://evan.im:6969/announce
+udp://exodus.desync.com:6969/announce
 udp://explodie.org:6969/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 udp://mail.segso.net:6969/announce
@@ -71,7 +73,6 @@ udp://su-data.com:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://t1.itrus.su:1212/announce
 udp://t2.itrus.su:1212/announce
-udp://tr.btube3.com:2010/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.bittor.pw:1337/announce
@@ -106,4 +107,5 @@ udp://tracker.transfur.org:6969/announce
 udp://tracker.tryhackx.org:6969/announce
 udp://tracker.wildkat.net:6969/announce
 udp://tracker.willy.pro:6969/announce
+udp://tracker2.dler.org:80/announce
 wss://tracker.openwebtorrent.com:443/announce
